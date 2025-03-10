@@ -1,8 +1,8 @@
-# Logo Equipo
+# 1. Logo Equipo
 
-# Modelo Verbal Definitivo
+# 2. Modelo Verbal Definitivo
 
-# Diagrama de Clases
+# 3. Diagrama de Clases
 
-# Diagrama de Arquitectura
+# 4. Diagrama de Arquitectura
 
