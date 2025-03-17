@@ -1,1 +1,1 @@
-[Python Enhancement Proposals (PEP 8)](https://peps.python.org/pep-0008/)
+En cuanto a la guía de programación para este proyecto, nos acogeremos a los _[Python Enhancement Proposals (PEP 8)](https://peps.python.org/pep-0008/)_.
