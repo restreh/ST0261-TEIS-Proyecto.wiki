@@ -1,4 +1,7 @@
 # 1. Logo Equipo
+Nombre del equipo: _**Line Feed**_
+>> ![Logo - Line Feed](https://github.com/user-attachments/assets/01448770-cf46-4493-a5c0-5231c3827539)
+
 
 # 2. Modelo Verbal Definitivo
 
