@@ -13,3 +13,5 @@ Este es un proyecto de desarrollo web utilizando el framework Django, en el cual
 
 # 4. Diagrama de Arquitectura
 
+>> ![Diagrama de Arquitectura](https://github.com/user-attachments/assets/7f152fe4-e327-4dd0-b2d0-df6a2a1a7a09)
+
