@@ -4,7 +4,7 @@ Nombre del equipo: _**Line Feed**_
 
 
 # 2. Modelo Verbal Definitivo
-Este es un proyecto de desarrollo utilizando el framework Django, en el cual implementaremos una solución genérica para tiendas de ropa, en las cuales intervendrán actores principales como: vendedor y cliente. Esta solución permitirá brindar una infraestructura general que puede ser fácilmente adaptada por cualquier tienda de ropa para sus necesidades de venta en línea.
+Este es un proyecto de desarrollo web utilizando el framework Django, en el cual implementaremos una solución genérica para tiendas de ropa, en las cuales intervendrán actores principales como: vendedor y cliente. Esta solución permitirá brindar una infraestructura general que puede ser fácilmente adaptada por cualquier tienda de ropa para sus necesidades de venta en línea.
 
 # 3. Diagrama de Clases
 
